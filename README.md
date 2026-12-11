@@ -31,4 +31,4 @@ La imagen `v1.0.0` permite probar la API sin instalar Python ni recuperar el mod
 | [Monitoreo de la API](docs/MONITOREO_CLASE_15.md) | Ensayo de tráfico, errores y latencia verificado; 15 tests locales aprobados en la versión con monitoreo. |
 | [Drift de datos](docs/RESULTADOS_DRIFT.md) | Cambios detectados en 11 de 19 variables. |
 
-[Checklist final](docs/CHECKLIST_FINAL.md) · [Runbook](docs/RUNBOOK.md) · [GitHub Actions](https://github.com/kud-1987/istea-customer-churn-ml/actions) · [Release v1.0.0](https://github.com/kud-1987/istea-customer-churn-ml/releases/tag/v1.0.0)
+[Runbook](docs/RUNBOOK.md) · [GitHub Actions](https://github.com/kud-1987/istea-customer-churn-ml/actions) · [Release v1.0.0](https://github.com/kud-1987/istea-customer-churn-ml/releases/tag/v1.0.0)
